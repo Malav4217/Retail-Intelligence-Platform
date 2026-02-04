@@ -1,0 +1,12 @@
+# Ignore local data files
+*.csv
+*.json
+*.xlsx
+
+# Ignore Python environment
+__pycache__/
+.venv/
+.env
+
+# Ignore OS files
+.DS_Store
