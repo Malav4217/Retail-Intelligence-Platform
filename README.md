@@ -310,7 +310,6 @@ retail-intelligence-platform/
     └── 03_gold_layer.ipynb
 ```
 
-For full architecture diagrams see [docs/architecture.md](docs/architecture.md)
 
 ---
 
